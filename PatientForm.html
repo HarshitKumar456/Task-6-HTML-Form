@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="display: flex; justify-content: center;">
+
+    <form action="# your API URL" method="post">
+
+    <div style="display: flex; flex-direction: column;border: 2px solid rgb(4, 75, 86); height: 1300px; width: 500px; background-color: rgb(175, 237, 249);">
+        <h4 style="margin: 0; color: blue;padding: 3px 0 0 5px;"> Primary Details </h4>
+        <div style="display: flex;flex-direction: column; border: 2px solid rgb(47, 54, 255); height: 270px; width: 480px;margin-left: 7px;">
+            <table style="border-spacing: 0 7px;">
+                <tr>
+                    <td style="padding: 5px;"> <h5 style="margin: 0;">Medicine No :</h5> </td>
+                    <td style="padding: 5px;"> <input type="number" style="border-radius: 5px;"> <strong> / </strong> Valid Till <input type="date"> </td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Title :</h5></td>
+                    <td  style="padding: 5px;"> 
+                        <select style="height: 20px;width: 150px;border-radius: 5px;">
+                            <option selected>None</option>
+                            <option> Mr. </option>
+                            <option> Mrs. </option>
+                            <option> Dr. </option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Name :</h5></td>
+                    <td> LastName , FirstName , MiddleName <input type="text" style="height: 20px;width: 280px;border-radius: 5px;"> </td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px; width: 90px;"> <h5 style="margin: 0;"> Pref. Name :</h5></td>
+                    <td> <input type="text" style="height: 20px;width: 190px;border-radius: 5px;"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px;"> <h5 style="margin: 0;"> DOB :</h5></td>
+                    <td> <input type="date"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px;"> <h5 style="margin: 0;"> Sex :</h5></td>
+                    <td> <label> <input type="radio" name="Sex"> Male </label> <label><input type="radio" name="Sex"> Female </label></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px;"> <h5 style="margin: 0;"> Family Name :</h5></td>
+                    <td> <input type="text" name="famName" style="height: 20px;width: 190px;border-radius: 5px;"></td>
+                </tr>
+            </table>
+        </div>
+
+
+        <h4 style="margin: 0; color: blue;padding: 3px 0 0 5px;"> Contact Details </h4>
+        <div style="display: flex;flex-direction: column; border: 2px solid rgb(47, 54, 255); height: 260px; width: 480px;margin-left: 7px;">
+            <table style="border-spacing: 0 10px;">
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Phone :</h5></td>
+                    <td style="padding: 5px;"> Home <input type="text" style="border-radius: 5px;height: 20px;width: 160px;"></td>
+                    <td style="padding: 5px;"> Work <input type="text" style="border-radius: 5px;height: 20px;width: 160px;"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px; width: 90px;"> <h5 style="margin: 0;"></h5></td>
+                    <td> Mobile <input type="text" style="height: 20px;width: 160px;border-radius: 5px;"></td>
+                    <td> Fax <input type="text" style="height: 20px;width: 160px;border-radius: 5px;"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px;"> <h5 style="margin: 0;"></h5></td>
+                    <td> Next of Kin <input type="text" style="height: 20px;width: 160px;border-radius: 5px;"></td>
+                    <td> Next of Kin Phone. <input type="text" style="height: 20px;width: 160px;border-radius: 5px;"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px; margin-top: 10px;"> <h5 style="margin: 0;"> Emerg. No :</h5></td>
+                    <td> <input type="text" style="height: 20px;width: 190px;border-radius: 5px;"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding: 5px; margin-top: 10px;"> <h5 style="margin: 0;"> Email :</h5></td>
+                    <td> <input type="email" style="height: 20px;width: 190px;border-radius: 5px;"></td>
+                </tr>
+            </table>
+        </div>
+
+
+         <h4 style="margin: 0; color: blue;padding: 3px 0 0 5px;"> Address Details </h4>
+        <div style="display: flex;flex-direction: column; border: 2px solid rgb(47, 54, 255); height: 455px; width: 480px;margin-left: 7px;">
+            <h4 style="margin: 0; color: blue;padding: 3px 0 0 5px;"> Residential Address </h4>
+            <div style="display: flex;flex-direction: column; border: 2px solid rgb(47, 54, 255); height: 170px; width: 470px;margin-left: 4px;">
+                 <table style="border-spacing: 0 10px;">
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Address 1 :</h5></td>
+                    <td> <input type="text" style="border-radius: 5px;height: 20px;width: 330px;"></td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Address 2 :</h5></td>
+                    <td> <input type="text" style="border-radius: 5px;height: 20px;width: 330px;"></td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> District :</h5></td>
+                    <td> <input type="text" style="border-radius: 5px;height: 20px;width: 130px;"> 
+                        <strong style="margin-left: 30px;"> State :</strong> <select style="height: 25px;width: 120px;border-radius: 5px;">
+                        <option selected>None</option>
+                        <option> Bihar </option>
+                        <option> Delhi </option>
+                        <option> Gujarat </option>
+                        <option> Mumbai </option>
+                    </select></td>
+                </tr>
+
+                                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Postal Code :</h5></td>
+                    <td> <input type="number" style="border-radius: 5px;height: 20px;width: 130px;"> 
+                        <strong style="margin-left: 10px;"> Country :</strong> <select style="height: 25px;width: 120px;border-radius: 5px;">
+                        <option selected>None</option>
+                        <option> India </option>
+                        <option> Australia </option>
+                        <option> America </option>
+                        <option> Russia </option>
+                    </select></td>
+                </tr>
+            </table>
+
+            </div>
+
+             <h4 style="margin: 0; color: blue;padding: 3px 0 0 5px;"> Single Address </h4>
+            <div style="display: flex;flex-direction: column; border: 2px solid rgb(47, 54, 255); height: 40px; width: 470px;margin-left: 4px;">
+                 <table style="border-spacing: 0 10px;">
+
+                <tr>
+                    <td style="padding-left: 30px;"> <h5 style="margin: 0;"> Are Mailing Address and residential Address same ?</h5></td>
+                    <td style="padding-right: 50px;"> <input type="checkbox"> Yes </td>
+                </tr>
+
+            </table>
+
+            </div>
+
+                       <h4 style="margin: 0; color: blue;padding: 3px 0 0 5px;"> Mailing Address </h4>
+            <div style="display: flex;flex-direction: column; border: 2px solid rgb(47, 54, 255); height: 160px; width: 470px;margin-left: 4px;">
+                 <table style="border-spacing: 0 10px;">
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Address 1 :</h5></td>
+                    <td> <input type="text" style="border-radius: 5px;height: 20px;width: 330px;"></td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Address 2 :</h5></td>
+                    <td> <input type="text" style="border-radius: 5px;height: 20px;width: 330px;"></td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> District :</h5></td>
+                    <td> <input type="text" style="border-radius: 5px;height: 20px;width: 130px;"> 
+                        <strong style="margin-left: 30px;"> State :</strong> <select style="height: 25px;width: 120px;border-radius: 5px;">
+                        <option selected>None</option>
+                        <option> Bihar </option>
+                        <option> Delhi </option>
+                        <option> Gujarat </option>
+                        <option> Mumbai </option>
+                    </select></td>
+                </tr>
+
+                                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Postal Code :</h5></td>
+                    <td> <input type="number" style="border-radius: 5px;height: 20px;width: 130px;"> 
+                        <strong style="margin-left: 10px;"> Country :</strong> <select style="height: 25px;width: 120px;border-radius: 5px;">
+                        <option selected>None</option>
+                        <option> India </option>
+                        <option> Australia </option>
+                        <option> America </option>
+                        <option> Russia </option>
+                    </select></td>
+                </tr>
+            </table>
+
+            </div>
+
+           
+        </div>
+
+        <div style="display: flex;flex-direction: column; height: 190px; width: 480px;margin-left: 7px;">
+            <table style="border-spacing: 0 10px;">
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> IHI Number :</h5></td>
+                    <td style="padding: 5px;"> 80036 <input type="text" style="border-radius: 5px;height: 20px;width: 160px;"></td>
+                </tr>
+
+                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Number Status :</h5></td>
+                    <td style="padding: 5px;"><input type="text" style="border-radius: 5px;height: 20px;width: 160px;"></td>
+                </tr>
+
+                                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Record Status :</h5></td>
+                    <td style="padding: 5px;"><input type="text" style="border-radius: 5px;height: 20px;width: 160px;"></td>
+                </tr>
+
+                                <tr>
+                    <td  style="padding: 5px;"> <h5 style="margin: 0;"> Last Updated :</h5></td>
+                    <td style="padding: 5px;"><input type="text" style="border-radius: 5px;height: 20px;width: 160px;"></td>
+                </tr>
+
+            </table>
+        </div>
+    <div style="display: flex;flex-direction: row; justify-content: center; margin-top: 10px;column-gap: 30px;">
+    <button type="submit"  style="padding: 8px 20px; border-radius: 5px; background-color: #047556; color: white; border: none;"> Submit </button>
+    <button type="reset"  style="padding: 8px 20px; border-radius: 5px; background-color: #c4380e; color: white; border: none;"> Clear </button>
+  </div>
+    </div>
+
+   </form>
+
+    
+</body>
+</html>
